@@ -1,7 +1,7 @@
 # ECC
 
 [![Stars](https://img.shields.io/github/stars/affaan-m/ECC?style=flat)](https://github.com/affaan-m/ECC/stargazers)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](../../LICENSE)
 ![Shell](https://img.shields.io/badge/-Shell-4EAA25?logo=gnu-bash&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/-Go-00ADD8?logo=go&logoColor=white)
@@ -98,7 +98,7 @@ cp -r ECC/rules/* ~/.claude/rules/
 /plugin list ecc@ecc
 ```
 
-**完成！** 您現在使用 15+ 代理程式、30+ 技能和 20+ 指令。
+**完成！** 您現在使用 72 代理程式、329 技能和 99 指令。
 
 ---
 
